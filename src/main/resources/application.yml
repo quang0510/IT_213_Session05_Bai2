@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: session05-bai2
+  ai:
+    openai:
+      api-key: ${OPEN_ROUTER_API_KEY:${GEMINI_API_KEY:YOUR_API_KEY}}
+      base-url: ${OPEN_ROUTER_BASED_URL:https://openrouter.ai/api/v1}
+      chat:
+        options:
+          model: ${OPEN_ROUTER_MODEL:google/gemini-2.5-flash}
+          temperature: 0.2
+
+server:
+  port: 8082
